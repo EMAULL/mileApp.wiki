@@ -3,11 +3,9 @@
 1. Sebutkan 3 kesalahan besar yang paling sering dilakukan oleh QA, dan berikan solusinya agar
 tidak terjadi atau terulang kembali.
 Jawaban :
-- Sulit untuk menyampaikan atau berkomunikasi.
-- Takut bertanya.
-- Memulai testing sebelum memahami ruang lingkupnya dan persyaratan.
-- Penulisan defact report yang kurang baik.
-- Saat menulis test case terlupakan beberapa requirement.
+- Sulit untuk menyampaikan atau berkomunikasi dan Takut bertanya. Solusinya pahami apa yang mau ditanyakan sebelum bertanya dan beranikan bahwa ini merupakan tanggung jawab sebagai QA itu sendiri.
+- Memulai testing sebelum memahami ruang environment dan requirement. Solusinya selalu pastikan semuanya sudah tidak ada yang mengganjal sebelum memulai testing dan selalu bertanya kepada team dan senior atau manager QA.
+- Penulisan defact report yang kurang baik dan saat menulis test case terlupakan beberapa requirement. Solusinya mempelajari dokumentasi sebelumnya agar menjadi referensi, terus belajar dan tidak malu bertanya.
 
 2. Jelaskan poin-poin terpenting yang harus diperhatikan dalam menganalisa dan membuat
 skenario test.
